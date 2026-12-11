@@ -7,7 +7,7 @@ This guide explains how to set up your account, complete the initial hydration a
 
 **HydraBuddy** comes with a bundled Java Runtime Environment (`jre`), so you do not need to install Java separately.
 
-1. Download **`HydraBuddy.zip`** from the **[Releases](../../releases)** section of this repository.
+1. Download **`HydraBuddy.zip`** from the **[Releases](https://github.com/elifkavgaci/HydraBuddy/releases)** section of this repository.
 2. Extract the entire archive into a folder on Windows.
    > ⚠️ **Note:** Do not move `hydrabuddy.exe` out of the extracted folder; it requires the `jre` and `src` folders in the same directory to run.
 3. Double-click **`hydrabuddy.exe`** to start the application.
